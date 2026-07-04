@@ -29,3 +29,24 @@ React · Next.js · TypeScript · Tailwind CSS · Sass · Figma
 Autodidacta, con foco en aprender lo que resuelve problemas reales. Abierto a feedback y a intercambio técnico.
 
 [GitHub](https://github.com/GianBaeza) · [LinkedIn](https://www.linkedin.com/in/gianbaeza/)
+## Sobre mí
+
+Desarrollador Frontend especializado en React, Next.js y TypeScript, con foco en arquitectura limpia y experiencia de usuario.
+
+También trabajo con entornos de desarrollo asistido por IA como parte de mi rutina diaria: orquestación de agentes, memoria persistente entre sesiones y pipelines de especificación, diseño e implementación, sobre OpenCode, Spec-Driven Development y Engram.
+
+Autodidacta, con lectura técnica e implementación práctica constante. Valoro el feedback honesto como parte del proceso de aprendizaje.
+
+**GitHub:** [github.com/gianbaeza](https://github.com/gianbaeza)
+**LinkedIn:** [in/gianbaeza](https://www.linkedin.com/in/gianbaeza/)
+
+---
+
+### Experiencia
+
+**Desarrollador Frontend** · Enero 2024 – Presente
+Ministerio de Desarrollo de la Comunidad, Provincia de Buenos Aires.
+
+Desarrollo aplicaciones web de gestión con Docker, Next.js, React y TypeScript, aplicando Clean Architecture, Screaming Architecture y patrones de diseño para construir interfaces accesibles y escalables. Trabajo junto al equipo backend para alinear criterios técnicos, sobre entornos dockerizados con GitLab para control de versiones e integración continua.
+
+Como parte de este trabajo, también diseño e integro entornos de desarrollo asistido por IA (agentes especializados, quality gates, memoria persistente vía Engram) que aplico sobre los proyectos del equipo.
