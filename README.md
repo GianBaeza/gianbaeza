@@ -1,8 +1,8 @@
-### Hola, soy Gian 👋
+### Hola, soy Gian
 
-Desarrollador Frontend enfocado en React, Next.js (App Router) y TypeScript. Construyo interfaces rápidas, accesibles y mantenibles, con especial atención a la arquitectura, el rendimiento y la traducción fiel de diseño a código.
+Desarrollador Frontend enfocado en React, Next.js (App Router) y TypeScript. Construyo interfaces rápidas, accesibles y mantenibles, con atención a la arquitectura, el rendimiento y la fidelidad entre diseño y código.
 
-En paralelo, diseño e implemento un ecosistema de desarrollo asistido por IA basado en orquestación de agentes y memoria persistente — un área en la que invierto tiempo de forma sostenida porque cambia cómo escribo y mantengo software.
+También trabajo con entornos de desarrollo asistido por IA —orquestación de agentes y memoria persistente entre sesiones— como parte de mi flujo diario, no como algo aparte del trabajo frontend.
 
 ---
 
@@ -10,9 +10,10 @@ En paralelo, diseño e implemento un ecosistema de desarrollo asistido por IA ba
 
 - **Arquitectura Frontend** — SSR/ISR, dynamic imports, metadata, optimización de imágenes.
 - **TypeScript sólido** — tipado estricto para reducir regresiones y mejorar la DX.
-- **Performance y UX** — análisis de bundle, lazy loading, Core Web Vitals, accesibilidad (semántica, foco, ARIA).
+- **Performance y UX** — análisis de bundle, lazy loading, Core Web Vitals, accesibilidad.
 - **Componentes escalables** — patrones claros, variantes controladas, tokens reutilizables.
-- **Colaboración saludable** — PRs pequeñas, feedback honesto y accionable.
+- **Entornos de desarrollo con IA** — orquestación de agentes, memoria persistente cross-session, pipelines de especificación e implementación.
+- **Colaboración** — PRs pequeñas, feedback honesto y accionable.
 - **Mejora continua** — refactor incremental, control de deuda técnica, documentación mínima útil.
 
 ---
@@ -21,18 +22,7 @@ En paralelo, diseño e implemento un ecosistema de desarrollo asistido por IA ba
 
 React · Next.js · TypeScript · Tailwind CSS · Sass · Figma
 
-**Expandiéndome hacia backend:** Python · FastAPI · SQL — para cerrar el ciclo front ↔ API ↔ base de datos.
-
----
-
-### Proyecto paralelo: AI-Augmented Development Ecosystem
-
-Sistema propio de desarrollo asistido por IA que integra **OpenCode**, **Spec-Driven Development** y **Engram** (memoria persistente cross-session). Coordina más de 13 agentes especializados a lo largo de un pipeline completo — exploración, especificación, diseño, implementación y verificación — con quality gates automáticos y revisión adversarial por jueces ciegos independientes.
-
-- Skill Resolver con 93 skills inyectados contextualmente según archivo y tarea.
-- Delegación asíncrona con persistencia a disco, timeouts y notificaciones batch.
-- Memoria del sistema sobre SQLite + FTS5, con más de 169 sesiones y 182 observaciones persistentes.
-- Aplicado en 13+ proyectos reales, desde templates hasta aplicaciones corporativas.
+**Explorando backend:** Python · FastAPI · SQL
 
 ---
 
