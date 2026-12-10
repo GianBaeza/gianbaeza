@@ -1,31 +1,17 @@
-### Hola, soy Gian
+# Gian Franco Baeza
 
-Desarrollador Frontend enfocado en React, Next.js (App Router) y TypeScript. Construyo interfaces rápidas, accesibles y mantenibles, con atención a la arquitectura, el rendimiento y la fidelidad entre diseño y código.
+**Frontend Developer** · Dirección de Informática, Ministerio de Desarrollo de la Comunidad (Provincia de Buenos Aires), desde enero de 2024.
+La Plata, Argentina · Analista Programador (UNLP)
 
-También trabajo con entornos de desarrollo asistido por IA —orquestación de agentes y memoria persistente entre sesiones— como parte de mi flujo diario, no como algo aparte del trabajo frontend.
+```
+stack    TypeScript · React · Next.js · Tailwind CSS
+infra    Docker · GitLab CI
+ia       Claude Code · OpenCode
+```
 
----
+- Aplicaciones web de gestión para un organismo público.
+- Design System compartido, publicado como paquete versionado.
+- Accesibilidad (WCAG 2.2), seguridad de sesión y validación de datos.
+- La IA es parte de mi flujo de trabajo diario.
 
-### Fortalezas
-
-- **Arquitectura Frontend** — SSR/ISR, dynamic imports, metadata, optimización de imágenes.
-- **TypeScript sólido** — tipado estricto para reducir regresiones y mejorar la DX.
-- **Performance y UX** — análisis de bundle, lazy loading, Core Web Vitals, accesibilidad.
-- **Componentes escalables** — patrones claros, variantes controladas, tokens reutilizables.
-- **Entornos de desarrollo con IA** — orquestación de agentes, memoria persistente cross-session, pipelines de especificación e implementación.
-- **Colaboración** — PRs pequeñas, feedback honesto y accionable.
-- **Mejora continua** — refactor incremental, control de deuda técnica, documentación mínima útil.
-
----
-
-### Stack principal
-
-React · Next.js · TypeScript · Tailwind CSS · Sass · Figma
-
-**Explorando backend:** Python · FastAPI · SQL
-
----
-
-Autodidacta, con foco en aprender lo que resuelve problemas reales. Abierto a feedback y a intercambio técnico.
-
-[GitHub](https://github.com/GianBaeza) · [LinkedIn](https://www.linkedin.com/in/gianbaeza/)
+[LinkedIn](https://www.linkedin.com/in/gianbaeza/) · [Portfolio](https://portafolios-2026.vercel.app)
