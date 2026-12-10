@@ -27,7 +27,7 @@ backend    Python · FastAPI · SQL (explorando)
 
 Desarrollo y mantengo aplicaciones web de gestión con Next.js (App Router), React y TypeScript. Trabajo en equipo con backend, en entornos dockerizados, con GitLab para control de versiones e integración continua.
 
-- **Autenticación y seguridad:** Keycloak, sesión por cookies manejadas en el servidor, autorización en capas, CSP y cabeceras de seguridad.
+- **Sesión y seguridad en el frontend:** sesión por cookies manejadas en el servidor de Next.js, autorización en capas, CSP y cabeceras de seguridad.
 - **Datos:** validación en la frontera de la aplicación, con tipos estrictos de punta a punta.
 - **Rendimiento:** Server Components, paginación en servidor y carga dinámica de módulos pesados.
 - **Pruebas:** tests automatizados de las reglas críticas.
