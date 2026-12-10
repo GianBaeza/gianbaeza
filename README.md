@@ -7,7 +7,7 @@ La Plata, Argentina · Estudiante de Analista Programador (UNLP)
 
 ## A qué me dedico
 
-Desarrollo aplicaciones web de gestión para un organismo público: sistemas con roles, aprobaciones, padrones y liquidaciones, donde los datos de las personas tienen que ser correctos y el acceso tiene que estar bien controlado. Mi foco es el frontend (Next.js, React y TypeScript), con interfaces accesibles, mantenibles y seguras.
+Desarrollo aplicaciones web de gestión para un organismo público. Mi foco es el frontend (Next.js, React y TypeScript), con interfaces accesibles, mantenibles y seguras.
 
 En paralelo trabajo con IA integrada al desarrollo diario (agentes, MCPs y flujos de especificación) y estoy aprendiendo a correr modelos de forma local.
 
@@ -25,17 +25,12 @@ backend    Python · FastAPI · SQL (explorando)
 
 **Frontend Developer** · Ministerio de Desarrollo de la Comunidad (PBA) · enero de 2024 – actualidad
 
-Trabajo en equipo con backend, en entornos dockerizados, con GitLab para control de versiones e integración continua. Sistemas en los que trabajo, descritos en general:
+Desarrollo y mantengo aplicaciones web de gestión con Next.js (App Router), React y TypeScript. Trabajo en equipo con backend, en entornos dockerizados, con GitLab para control de versiones e integración continua.
 
-- **Gestión de beneficiarios y proyectos:** altas, bajas y reemplazos con aprobación en dos etapas, notificaciones en tiempo real y generación del padrón de liquidación. Permisos por rol y por estado, con autorización en capas.
-- **Administración de usuarios y accesos:** usuarios externos, sistemas y roles sobre Keycloak. Reglas para no dar de alta personas inexistentes, duplicadas o fallecidas.
-- **Becas y liquidaciones:** validaciones de CUIL y CBU, estados de cada becario y liquidaciones por período con sus PDFs. Incluyó una migración urgente a Next 16 y React 19 por una vulnerabilidad crítica en React Server Components.
-- **Rendiciones de espacios comunitarios:** acceso según las capacidades que informa el backend, CSP y cabeceras de seguridad, y exportación a Excel y PDF.
-- **Verificación de DNI en el navegador:** OCR, código PDF417 y zona MRZ con validación de dígitos verificadores y cruce entre frente y dorso, sin enviar imágenes a un servidor.
-- **Relevamiento de un sistema de viáticos:** análisis por dominio y capas, modelo de datos propuesto y lista de brechas para su rediseño.
-
-Prácticas transversales:
-
+- **Autenticación y seguridad:** Keycloak, sesión por cookies manejadas en el servidor, autorización en capas, CSP y cabeceras de seguridad.
+- **Datos:** validación en la frontera de la aplicación, con tipos estrictos de punta a punta.
+- **Rendimiento:** Server Components, paginación en servidor y carga dinámica de módulos pesados.
+- **Pruebas:** tests automatizados de las reglas críticas.
 - **Design System compartido:** tokens en JSON que generan el CSS en cada build, componentes accesibles y tema claro y oscuro. Cambiar un color se propaga a todas las apps.
 - **Nexus como registro privado:** el Design System se publica como paquete versionado (versiones estables y snapshots para probar cambios). En Docker y CI la autenticación viaja como secreto de build, para que no quede en las capas de la imagen.
 - **Accesibilidad WCAG 2.2 AA:** HTML semántico, foco gestionado, teclado completo y tooltips en todo botón de solo ícono.
