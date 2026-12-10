@@ -65,17 +65,15 @@ La IA es parte de mi trabajo diario. Armé un entorno de desarrollo asistido por
 
 **De la documentación al merge request**
 
-```mermaid
-flowchart LR
-    D[Documentación funcional] --> T[Épicas, tareas y subtareas]
-    T --> R[Redmine]
-    R --> F["/feature: slices"]
-    F --> I[Agente de desarrollo]
-    I --> V[Revisión en paralelo: UI y seguridad]
-    V --> I
-    V --> G[Commit, push y MR en GitLab]
-    G --> R
-    M[(Memoria persistente)] <--> I
+```
+1  documentación funcional
+2  épicas, tareas y subtareas       →  Redmine
+3  /feature: slices                 →  agente de desarrollo
+4  revisión en paralelo             →  UI y accesibilidad · seguridad
+5  correcciones                     →  vuelven al paso 3
+6  commit · push · merge request    →  GitLab, actualiza la tarea
+
+   memoria persistente (Engram) durante todo el ciclo
 ```
 
 Las escrituras en Redmine y GitLab pasan siempre por una vista previa antes de ejecutarse.
